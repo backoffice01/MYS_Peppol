@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="D:/MYSPeppol/MYSPeppol.Console/MYSPeppol.Console/MYSPeppol.Console.csproj" />
+  <Project Path="D:/MYSPeppol/MYSPeppol.Console/MYSPeppol.Helper/MYSPeppol.Helper.csproj" />
+  <Project Path="D:/MYSPeppol/MYSPeppol.Console/MYSPeppol.Models/MYSPeppol.Models.csproj" />
+  <Project Path="D:/MYSPeppol/MYSPeppol.Console/MYSPeppol.Services/MYSPeppol.Services.csproj" />
+  <Project Path="D:/MYSPeppol/MYSPeppol.Console/MYSPeppol.XMLGenerate/MYSPeppol.XMLGenerate.csproj" />
+</Solution>

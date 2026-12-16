@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.13" />
+    <PackageReference Include="Npgsql" Version="8.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MYSPeppol.Models\MYSPeppol.Models.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Common.Config">
+      <HintPath>..\..\Common\Common.Config.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Config">
+	  <HintPath>..\..\Common\Common.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.DataAccess.PostgreSql">
+      <HintPath>..\..\Common\Common.DataAccess.PostgreSql.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.DataAccess.RDBMS">
+      <HintPath>..\..\Common\Common.DataAccess.RDBMS.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
