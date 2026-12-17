@@ -12,6 +12,10 @@ using Serilog.Events;
 using System;
 using System.Net;
 using MYSPeppol.Models;
+using MYSPeppol.Services;
+using MYSPeppol.Services.Interface;
+using MYSPeppol.Services.Services.Postgres;
+using MYSPeppol.XMLGenerate;
 
 namespace MYSPeppol.Console
 {
@@ -201,6 +205,12 @@ namespace MYSPeppol.Console
                     // ==========================================
                     // 2. BACKGROUND WORKERS
                     // ==========================================
+
+                    services.AddSingleton<ConnectionStringManagerv1>();
+                    services.AddSingleton<IeInvoiceServices, eInvoiceServices>();
+                    services.AddSingleton<PintMyInvoiceService>();
+                    services.AddSingleton<PintMyXmlGenerator>();
+                    services.AddSingleton<PintMyXmlProcessor>();
 
                     services.AddHostedService<Worker>();
 

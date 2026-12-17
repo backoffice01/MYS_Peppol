@@ -6,6 +6,13 @@ namespace MYSPeppol.Console
 {
     public class Worker : IHostedService
     {
+        private readonly PintMyXmlProcessor _pintMyXmlProcessor;
+
+        public Worker(PintMyXmlProcessor pintMyXmlProcessor)
+        {
+            _pintMyXmlProcessor = pintMyXmlProcessor;
+        }
+
         public async Task StartAsync(CancellationToken cancellationToken)
         {
             System.Console.WriteLine("Worker Service Started");
@@ -15,6 +22,9 @@ namespace MYSPeppol.Console
             {
                 try
                 {
+                    // Fetch cleared invoices and create their PINT-MY XML
+                    await _pintMyXmlProcessor.ProcessPendingInvoices(cancellationToken);
+
                     // Small delay to avoid tight loop
                     await Task.Delay(2000, cancellationToken);
                 }
