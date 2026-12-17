@@ -12,6 +12,11 @@
   </ItemGroup>
 
   <ItemGroup>
+    <!-- Unfinished copy of the UAE generator: it does not compile. PINT-MY XML is built by PintMyXmlGenerator.cs -->
+    <Compile Remove="eInvoiceXMLGenerate.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\MYSPeppol.Models\MYSPeppol.Models.csproj" />
   </ItemGroup>
 

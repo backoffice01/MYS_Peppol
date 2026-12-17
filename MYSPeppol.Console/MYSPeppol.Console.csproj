@@ -19,6 +19,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\MYSPeppol.Models\MYSPeppol.Models.csproj" />
+    <ProjectReference Include="..\MYSPeppol.Services\MYSPeppol.Services.csproj" />
+    <ProjectReference Include="..\MYSPeppol.XMLGenerate\MYSPeppol.XMLGenerate.csproj" />
   </ItemGroup>
 
   <ItemGroup>
